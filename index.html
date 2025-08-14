@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>My Portfolio — Aurora Style</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div style="font-weight:800">Junaid's</div>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="toggle-btn" id="themeToggle">🌙</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="about" class="reveal about-section">
+    <div class="container about-grid">
+      <div class="about-photo">
+        <div class="photo-frame">
+          <img src="images/photo (2).jpeg" alt="Profile Photo">
+        </div>
+      </div>
+      <div class="about-text">
+        <h1>I'm <span class="highlight">Mohammed Junaid</span></h1>
+        <p>
+          I’m a passionate web developer who loves crafting clean, modern, and user-friendly websites.
+          I specialize in HTML, CSS, JavaScript, and frameworks like React. 
+          I believe design and functionality go hand-in-hand to create exceptional user experiences.
+        </p>
+        <a href="#projects" class="btn">View My Projects</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="reveal">
+    <div class="container">
+      <h2 class="center">Projects</h2>
+      <div class="projects">
+
+        <div class="card project-card">
+          <img src="images/image.png" alt="MyShopz Website">
+          <div class="project-card-content">
+            <h3>E-Commerce Website - MyShopz</h3>
+            <p>Developed a dynamic online shopping platform using HTML, CSS, JavaScript, PHP, and SQL. Implemented secure authentication login, signup, logout, and cart management features for seamless transactions.</p>
+          </div>
+        </div>
+
+        <div class="card project-card">
+          <img src="images/image1.jpeg" alt="E-Banking Phishing Detection">
+          <div class="project-card-content">
+            <h3>Detecting E-Banking Phishing Websites</h3>
+            <p>Built a detection system for E-Banking phishing websites using HTML, CSS, JavaScript, Node.js, MongoDB, and data mining techniques to analyze and identify malicious URLs.</p>
+          </div>
+        </div>
+
+        <div class="card project-card">
+          <img src="images/image2.jpeg" alt="Sales Performance Visualizer">
+          <div class="project-card-content">
+            <h3>Sales Performance Visualizer</h3>
+            <p>Created an interactive dashboard with visualizations, filtering, drill-downs, and Random Forest forecasting using Python, Flask, Streamlit, and scikit-learn.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="reveal">
+    <div class="container">
+      <h2 class="center">Skills</h2>
+      <div class="grid skills-grid">
+        <div class="skill"><i class="devicon-html5-plain colored"></i>HTML5</div>
+        <div class="skill"><i class="devicon-css3-plain colored"></i>CSS3</div>
+        <div class="skill"><i class="devicon-javascript-plain colored"></i>JavaScript</div>
+        <div class="skill"><i class="devicon-php-plain colored"></i> PHP</div>
+        <div class="skill"><i class="devicon-java-plain colored"></i> Java</div>
+        <div class="skill"><i class="devicon-python-plain colored"></i> Python</div>
+        <div class="skill"><i class="devicon-mysql-plain colored"></i> MySQL</div>
+        <div class="skill"><i class="devicon-git-plain colored"></i>Git & GitHub</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="reveal">
+    <div class="container">
+      <h2 class="center">Contact Me</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button class="btn" type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    © 2024 Junaid's. All rights reserved.
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
